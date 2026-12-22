@@ -30,7 +30,7 @@ export function ProjetosContent() {
             <Link
               key={proj.slug}
               href={`/projetos/${proj.slug}/`}
-              className="group flex flex-col justify-between gap-4 rounded-xl border p-6 transition-colors hover:border-teal-600 dark:hover:border-teal-400 sm:flex-row sm:items-center"
+              className="group flex flex-col justify-between gap-4 rounded-xl border p-6 transition-colors hover:border-neutral-400 dark:hover:border-neutral-600 sm:flex-row sm:items-center"
               style={{
                 borderColor: "var(--border)",
                 backgroundColor: "var(--surface)",

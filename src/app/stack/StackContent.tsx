@@ -29,7 +29,7 @@ export function StackContent() {
                 <Link
                   key={tec.slug}
                   href={`/stack/${tec.slug}/`}
-                  className="rounded-xl border p-5 transition-colors hover:border-teal-600 dark:hover:border-teal-400"
+                  className="rounded-xl border p-5 transition-colors hover:border-neutral-400 dark:hover:border-neutral-600"
                   style={{
                     borderColor: "var(--border)",
                     backgroundColor: "var(--surface)",

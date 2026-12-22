@@ -54,13 +54,13 @@ export function ProjetoDetalheContent({ projeto }: { projeto: Projeto }) {
               href={projeto.repoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "var(--accent)" }}
+              className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-bold uppercase tracking-wider transition-opacity hover:opacity-85"
+              style={{ backgroundColor: "var(--accent)", color: "var(--accent-fg)" }}
             >
-              <span className="dark:text-slate-950">
+              <span>
                 {isEn ? en.labels.verCodigo : "Ver repositório no GitHub"}
               </span>
-              <ExternalLink className="h-4 w-4 dark:text-slate-950" />
+              <ExternalLink className="h-4 w-4" />
             </a>
           </div>
         )}
@@ -128,7 +128,7 @@ export function ProjetoDetalheContent({ projeto }: { projeto: Projeto }) {
                 <Link
                   key={t.slug}
                   href={`/stack/${t.slug}/`}
-                  className="rounded-md border px-2.5 py-1 font-mono text-xs transition-colors hover:border-teal-600 dark:hover:border-teal-400"
+                  className="rounded-md border px-2.5 py-1 font-mono text-xs transition-colors hover:border-neutral-400 dark:hover:border-neutral-600"
                   style={{
                     borderColor: "var(--border)",
                     color: "var(--text)",

@@ -1,5 +1,6 @@
 "use client";
 
+import { Github, Linkedin, Mail } from "lucide-react";
 import { perfil } from "@/data/perfil";
 import { useLanguage } from "./LanguageProvider";
 
@@ -8,15 +9,15 @@ export function Footer() {
 
   return (
     <footer
-      className="mt-20 border-t"
+      className="mt-24 border-t"
       style={{
         borderColor: "var(--border)",
-        backgroundColor: "var(--surface)",
+        backgroundColor: "var(--bg)",
       }}
     >
-      <div className="mx-auto flex max-w-5xl flex-col items-start justify-between gap-4 px-4 py-8 text-sm sm:flex-row sm:items-center sm:px-6">
+      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 py-10 text-sm sm:flex-row sm:items-center sm:px-6">
         <div>
-          <p className="font-semibold">{perfil.nome}</p>
+          <p className="font-display text-lg tracking-wider">THIAGO SILVA</p>
           <p className="text-xs" style={{ color: "var(--text-muted)" }}>
             {lang === "en"
               ? "Full Stack Developer · Curitiba, PR · React / Next.js · C# / .NET"
@@ -24,27 +25,33 @@ export function Footer() {
           </p>
         </div>
         <div
-          className="flex flex-wrap items-center gap-4 text-xs font-medium"
+          className="flex flex-wrap items-center gap-5 text-xs font-medium"
           style={{ color: "var(--text-muted)" }}
         >
           <a
             href={perfil.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:underline"
+            className="inline-flex items-center gap-1.5 transition-colors hover:text-[var(--text)]"
           >
-            GitHub
+            <Github className="h-4 w-4" />
+            <span>GitHub</span>
           </a>
           <a
             href={perfil.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:underline"
+            className="inline-flex items-center gap-1.5 transition-colors hover:text-[var(--text)]"
           >
-            LinkedIn
+            <Linkedin className="h-4 w-4" />
+            <span>LinkedIn</span>
           </a>
-          <a href={`mailto:${perfil.email}`} className="hover:underline">
-            {perfil.email}
+          <a
+            href={`mailto:${perfil.email}`}
+            className="inline-flex items-center gap-1.5 transition-colors hover:text-[var(--text)]"
+          >
+            <Mail className="h-4 w-4" />
+            <span>{perfil.email}</span>
           </a>
         </div>
       </div>

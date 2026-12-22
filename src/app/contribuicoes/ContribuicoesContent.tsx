@@ -73,7 +73,7 @@ export function ContribuicoesContent() {
               <Link
                 key={item.slug}
                 href={`/projetos/${item.slug}/`}
-                className="block rounded-xl border p-5 transition-colors hover:border-teal-600 dark:hover:border-teal-400"
+                className="block rounded-xl border p-5 transition-colors hover:border-neutral-400 dark:hover:border-neutral-600"
                 style={{
                   borderColor: "var(--border)",
                   backgroundColor: "var(--surface)",

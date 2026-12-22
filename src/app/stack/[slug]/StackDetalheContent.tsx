@@ -53,7 +53,7 @@ export function StackDetalheContent({ tecnologia }: { tecnologia: Tecnologia }) 
               <Link
                 key={proj.slug}
                 href={`/projetos/${proj.slug}/`}
-                className="group flex items-center justify-between gap-4 rounded-xl border p-5 transition-colors hover:border-teal-600 dark:hover:border-teal-400"
+                className="group flex items-center justify-between gap-4 rounded-xl border p-5 transition-colors hover:border-neutral-400 dark:hover:border-neutral-600"
                 style={{
                   borderColor: "var(--border)",
                   backgroundColor: "var(--surface)",
