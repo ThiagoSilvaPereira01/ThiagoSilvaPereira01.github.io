@@ -24,12 +24,13 @@ export function ScrollProgress() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none fixed top-0 left-0 right-0 z-50 h-[2px] bg-transparent"
+      className="pointer-events-none fixed top-0 right-1.5 bottom-0 z-50 hidden w-[2px] sm:block"
+      style={{ backgroundColor: "color-mix(in srgb, var(--border) 60%, transparent)" }}
     >
       <div
-        className="h-full transition-[width] duration-75 ease-out"
+        className="w-full transition-[height] duration-75 ease-out"
         style={{
-          width: `${progress}%`,
+          height: `${progress}%`,
           backgroundColor: "var(--accent)",
         }}
       />
