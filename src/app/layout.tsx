@@ -5,6 +5,8 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { AmbientBackground } from "@/components/AmbientBackground";
+import { ScrollProgress } from "@/components/ScrollProgress";
 import { perfil } from "@/data/perfil";
 
 export const metadata: Metadata = {
@@ -60,6 +62,8 @@ export default function RootLayout({
       <body className="min-h-screen antialiased">
         <ThemeProvider>
           <LanguageProvider>
+            <ScrollProgress />
+            <AmbientBackground />
             <Header />
             <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
               {children}
